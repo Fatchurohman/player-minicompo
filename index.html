@@ -130,7 +130,7 @@
     }
 
     /* ============================================================
-       1. TOP HEADER & BRANDING (3D EMAS MEWAH)
+       1. TOP HEADER & PLAT LOGAM SILVER 4 BAUT
        ============================================================ */
     .top-deck {
       padding: 2px 10px 4px 10px;
@@ -139,52 +139,73 @@
 
     .brand-row {
       display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 8px;
+      justify-content: flex-start;
+      align-items: center;
     }
+
+    .metal-plate {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px 22px;
+      border-radius: 5px;
+      background-color: #9aa2b0;
+      background-image:
+        repeating-linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.06) 0px,
+          rgba(255, 255, 255, 0.06) 1px,
+          rgba(0, 0, 0, 0.04) 1px,
+          rgba(0, 0, 0, 0.04) 2px
+        ),
+        linear-gradient(
+          165deg,
+          #d7dde6 0%,
+          #aeb6c4 28%,
+          #7f8896 55%,
+          #c4ccd8 78%,
+          #68707d 100%
+        );
+      border: 1px solid #4c535e;
+      box-shadow:
+        0 4px 9px rgba(0, 0, 0, 0.78),
+        0 1px 0 rgba(255, 255, 255, 0.14),
+        inset 0 1px 1px rgba(255, 255, 255, 0.65),
+        inset 0 -1px 2px rgba(0, 0, 0, 0.55);
+    }
+
+    .plate-bolt {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #f1f5f9, #64748b 65%, #1e293b 100%);
+      box-shadow:
+        0 1px 1px rgba(255, 255, 255, 0.45),
+        inset 0 1px 1px rgba(0, 0, 0, 0.75);
+      pointer-events: none;
+    }
+    .plate-bolt.tl { top: 4px; left: 5px; }
+    .plate-bolt.tr { top: 4px; right: 5px; }
+    .plate-bolt.bl { bottom: 4px; left: 5px; }
+    .plate-bolt.br { bottom: 4px; right: 5px; }
 
     .brand-logo {
       position: relative;
       display: inline-block;
-      font-size: 1.65rem;
+      padding-right: 2px;
+      font-size: 1.48rem;
       font-weight: 900;
       font-style: italic;
-      letter-spacing: 0.4px;
+      letter-spacing: 0.3px;
       line-height: 1.05;
-      background: linear-gradient(
-        165deg,
-        #fff8db 0%,
-        #f3d078 24%,
-        #c8963e 52%,
-        #fce49c 74%,
-        #8c6222 100%
-      );
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      filter:
-        drop-shadow(0 1px 0 rgba(255, 248, 214, 0.45))
-        drop-shadow(0 1.5px 0 #7a5318)
-        drop-shadow(0 3px 0 #4d330c)
-        drop-shadow(0 4.5px 1px rgba(0, 0, 0, 0.85))
-        drop-shadow(0 8px 10px rgba(0, 0, 0, 0.9));
-    }
-
-    .brand-logo::after {
-      content: attr(data-text);
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        180deg,
-        rgba(255, 255, 255, 0.55) 0%,
-        rgba(255, 255, 255, 0.08) 45%,
-        transparent 52%
-      );
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      pointer-events: none;
+      color: #c9d1dc;
+      text-shadow:
+        0 -1px 0 rgba(255, 255, 255, 0.55),
+        0 1px 1px rgba(255, 255, 255, 0.3),
+        0 2px 1.5px rgba(15, 20, 28, 0.85),
+        0 3px 4px rgba(0, 0, 0, 0.55);
     }
 
     .model-code {
@@ -193,7 +214,7 @@
       color: #9ba5b5;
       font-weight: 700;
       text-transform: uppercase;
-      margin-top: 3px;
+      margin-top: 5px;
     }
 
     .power-row {
@@ -1469,12 +1490,18 @@
     <div class="toast-vfd" id="vfdToast"></div>
 
     <!-- =========================================================
-         1. HEADER & BRANDING (MEREK: fatur62)
+         1. HEADER & BRANDING (PLAT LOGAM SILVER 4 BAUT)
          ========================================================= -->
     <header class="top-deck">
       <div class="brand-row">
         <div>
-          <div class="brand-logo" data-text="fatur62">fatur62</div>
+          <div class="metal-plate">
+            <span class="plate-bolt tl"></span>
+            <span class="plate-bolt tr"></span>
+            <span class="plate-bolt bl"></span>
+            <span class="plate-bolt br"></span>
+            <div class="brand-logo">fatur62</div>
+          </div>
           <div class="model-code">HIGH FIDELITY STEREO COMPONENT SYSTEM • FC-62PRO</div>
         </div>
       </div>
